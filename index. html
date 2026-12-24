@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ella's Little World ♡</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Georgia,serif;
+ background:linear-gradient(135deg,#fff0f5,#fbd3e2,#fff8fb);
+ color:#813d5b;
+ text-align:center;
+ min-height:100vh;
+}
+#app{max-width:650px;margin:auto;padding:22px 18px 45px}
+header{margin:10px auto 25px}
+.brand{font-size:13px;letter-spacing:4px;color:#b66b89}
+.progress{
+ height:7px;background:#f4c4d7;border-radius:20px;
+ overflow:hidden;margin:18px 0 30px;
+}
+#bar{height:100%;width:12.5%;background:#c65d88;transition:.4s}
+.page{display:none;animation:appear .5s ease}
+.page.active{display:block}
+@keyframes appear{
+ from{opacity:0;transform:translateY(12px)}
+ to{opacity:1;transform:translateY(0)}
+}
+h1{font-size:clamp(30px,8vw,45px);color:#b94e7b}
+h2{color:#b94e7b;font-size:27px}
+p{font-size:17px;line-height:1.8}
+.small{font-size:14px;color:#a66a83}
+.card{
+ background:#fffafd;border:1px solid #f5c9da;
+ border-radius:25px;padding:28px 22px;
+ box-shadow:0 8px 25px #b45a7820;margin:18px 0;
+}
+button{
+ border:0;border-radius:30px;padding:13px 25px;
+ background:#bd5b85;color:white;font-size:15px;
+ cursor:pointer;margin:8px;font-family:inherit;
+}
+button.secondary{background:#f4d2df;color:#8b4260}
+button:disabled{opacity:.4;cursor:not-allowed}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:28px}
+.nav button{min-width:110px}
+.sparkle{font-size:28px;margin:12px}
+.gifts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.gift{
+ background:#fff0f6;border:1px solid #edb6cc;
+ border-radius:20px;padding:20px 7px;cursor:pointer;
+ min-height:125px;display:flex;flex-direction:column;
+ justify-content:center;align-items:center;
+}
+.gift span{font-size:38px}
+.gift strong{font-size:13px;margin-top:10px}
+.message{
+ display:none;background:#fff0f6;border-radius:18px;
+ padding:16px;margin-top:15px;line-height:1.7;
+}
+.letter{text-align:left;line-height:1.9}
+.letter p{font-size:17px}
+.envelope{font-size:75px}
+.footer{font-size:13px;color:#b16c89;margin-top:30px}
+</style>
+</head>
+
+<body>
+<div id="app">
+
+<header>
+ <div class="brand">✧ ELLA'S LITTLE WORLD ✧</div>
+ <div class="progress"><div id="bar"></div></div>
+ <div class="small" id="counter">Page 1 of 12</div>
+</header>
+
+<!-- 1 WELCOME -->
+<section class="page active">
+ <div class="sparkle">✧ ♡ ✧</div>
+ <div class="card">
+  <p class="small">A little world made especially for you</p>
+  <h1>Someone special deserves a special day...</h1>
+  <p>And today, that someone is YOU, Ella! ♡</p>
+  <p>Welcome to your own little birthday world. I have something special waiting for you.</p>
+  <div class="sparkle">🎀 ✨ 🎂</div>
+ </div>
+</section>
+
+<!-- 2 RULES -->
+<section class="page">
+ <div class="card">
+  <h1>Before We Begin...</h1>
+  <p>Welcome, Ella! Before entering your birthday world, there are just a few little rules.</p>
+  <p>♡ Enjoy every moment.</p>
+  <p>♡ Accept all the birthday love.</p>
+  <p>♡ Don't rush. There are surprises waiting.</p>
+  <p>♡ Remember that today is all about YOU!</p>
+  <div class="sparkle">🎀</div>
+ </div>
+</section>
+
+<!-- 3 WHY ELLA IS SPECIAL -->
+<section class="page">
+ <div class="card">
+  <h1>What Makes You Special?</h1>
+  <p>Ella, you are funny, sweet and caring.</p>
+  <p>You have a way of making moments brighter, bringing laughter and showing kindness in your own little ways.</p>
+  <p>This little website is a reminder that you are appreciated and deserve to be celebrated.</p>
+  <div class="sparkle">♡ 🌷 ♡</div>
+ </div>
+</section>
+
+<!-- 4 MYSTERY GIFTS -->
+<section class="page">
+ <div class="card">
+  <h1>The Mystery Gift Room</h1>
+  <p>Three little gifts are waiting for you. Tap each box to discover what's inside!</p>
+
+  <div class="gifts">
+   <div class="gift" onclick="openGift(0)">
+    <span>🎁</span><strong>Sweet Wishes</strong>
+   </div>
+   <div class="gift" onclick="openGift(1)">
+    <span>🎀</span><strong>Funny Wishes</strong>
+   </div>
+   <div class="gift" onclick="openGift(2)">
+    <span>💝</span><strong>Family Love</strong>
+   </div>
+  </div>
+
+  <div class="message" id="gift0">
+   May your days be filled with happiness, beautiful opportunities, laughter and lovely surprises. May this new year bring you wonderful things! ♡
+  </div>
+  <div class="message" id="gift1">
+   Happy birthday, Ella! Today you are officially allowed to eat cake, receive gifts and behave like the main character. No complaints accepted! 😂🎂
+  </div>
+  <div class="message" id="gift2">
+   May you always feel surrounded by love, support and people who genuinely care about you. Your family is wishing you a beautiful birthday and a wonderful year ahead. ♡
+  </div>
+
+  <p class="small" id="giftHint">Open all three gifts to continue.</p>
+ </div>
+</section>
+
+<!-- 5 LETTER INTRO -->
+<section class="page">
+ <div class="card">
+  <div class="envelope">💌</div>
+  <h1>A Little Letter For You</h1>
+  <p>There are some things that deserve more than a simple birthday message.</p>
+  <p>So, Ella, I put together a little letter just for you. Take your time and enjoy every chapter.</p>
+  <p class="small">Your special letter is waiting...</p>
+ </div>
+</section>
+
+<!-- 6 LETTER CHAPTER 1 -->
+<section class="page">
+ <div class="card letter">
+  <p class="small">CHAPTER ONE</p>
+  <h2>Dear Ella ♡</h2>
+  <p>Happy birthday, Ella!</p>
+  <p>Today is all about celebrating you, and I hope you know how special this day is. Another year, another reason to smile, and another opportunity to make beautiful memories.</p>
+  <p>I wanted to create something a little different for your birthday, something you could open and enjoy, instead of just sending an ordinary message.</p>
+  <p>And here we are! ♡</p>
+ </div>
+</section>
+
+<!-- 7 LETTER CHAPTER 2 -->
+<section class="page">
+ <div class="card letter">
+  <p class="small">CHAPTER TWO</p>
+  <h2>Your Little Personality</h2>
+  <p>One thing about you, Ella, is that you are funny, sweet and caring.</p>
+  <p>You bring your own kind of energy, and that is something worth appreciating.</p>
+  <p>Never lose the lovely parts of yourself. Keep laughing, keep being kind and keep being wonderfully YOU.</p>
+ </div>
+</section>
+
+<!-- 8 LETTER CHAPTER 3 -->
+<section class="page">
+ <div class="card letter">
+  <p class="small">CHAPTER THREE</p>
+  <h2>If I Could Give You Anything...</h2>
+  <p>I would wish you happiness that lasts, friendships that are genuine and opportunities that take you closer to your dreams.</p>
+  <p>I wish you beautiful experiences, countless reasons to smile and the courage to go after everything good that life has waiting for you.</p>
+  <p>May this new chapter be kinder, brighter and full of blessings.</p>
+ </div>
+</section>
+
+<!-- 9 LETTER CHAPTER 4 -->
+<section class="page">
+ <div class="card letter">
+  <p class="small">CHAPTER FOUR</p>
+  <h2>A Little Reminder</h2>
+  <p>Always remember that you deserve kindness, appreciation and genuine love.</p>
+  <p>Never feel that you have to be perfect to be celebrated. You are allowed to grow, learn, make mistakes and discover new things about yourself.</p>
+  <p>Keep shining in your own way, Ella. ♡</p>
+ </div>
+</section>
+
+<!-- 10 LETTER CHAPTER 5 -->
+<section class="page">
+ <div class="card letter">
+  <p class="small">CHAPTER FIVE</p>
+  <h2>One Last Thing...</h2>
+  <p>I hope you look back on today and remember how loved and celebrated you are.</p>
+  <p>Thank you for being the funny, sweet and caring Ella that we know.</p>
+  <p>Happy birthday once again! May your next chapter be filled with beautiful surprises.</p>
+  <p style="text-align:right">With love,<br><strong>Comfort ♡</strong></p>
+ </div>
+</section>
+
+<!-- 11 GRAND FINALE -->
+<section class="page">
+ <div class="card">
+  <div class="sparkle">🎂 ✨ 🎀</div>
+  <h1>Happy Birthday, Ella!</h1>
+  <p>May your smile never fade, your heart remain happy and your days be filled with beautiful moments.</p>
+  <h2>Today is YOUR day! ♡</h2>
+  <p>Enjoy every second of it.</p>
+  <div class="sparkle">🌷 💗 🌷</div>
+  <p class="small">A little birthday world, made with love.</p>
+  <button onclick="nextPage()">Leave Website ♡</button>
+ </div>
+</section>
+
+<!-- 12 GOODBYE -->
+<section class="page">
+ <div class="card">
+  <div class="sparkle">🌙 ✨</div>
+  <h1>Until Next Time, Ella...</h1>
+  <p>Thank you for visiting your little birthday world.</p>
+  <p>May the happiness you felt here follow you into every new day.</p>
+  <h2>Stay lovely. Stay happy. ♡</h2>
+  <p>Made especially for you,</p>
+  <h2>Comfort</h2>
+  <div class="sparkle">🎀 ♡ 🎀</div>
+ </div>
+</section>
+
+<div class="nav">
+ <button class="secondary" id="back" onclick="prevPage()">← Back</button>
+ <button id="next" onclick="nextPage()">Next →</button>
+</div>
+
+<div class="footer">Made with love ♡ Comfort</div>
+</div>
+
+<script>
+const pages=document.querySelectorAll(".page");
+let current=0;
+let opened=[false,false,false];
+
+function update(){
+ pages.forEach((p,i)=>p.classList.toggle("active",i===current));
+ document.getElementById("counter").textContent=
+ "Page "+(current+1)+" of "+pages.length;
+ document.getElementById("bar").style.width=
+ ((current+1)/pages.length*100)+"%";
+ document.getElementById("back").style.visibility=
+ current===0?"hidden":"visible";
+ document.getElementById("next").style.display=
+ current===pages.length-1||current===10?"none":"inline-block";
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function nextPage(){
+ if(current===3&&!opened.every(Boolean)){
+  document.getElementById("giftHint").textContent=
+  "Open all three gifts first, Ella! ♡";
+  return;
+ }
+ if(current<pages.length-1){
+  current++;
+  update();
+ }
+}
+
+function prevPage(){
+ if(current>0){
+  current--;
+  update();
+ }
+}
+
+function openGift(n){
+ document.getElementById("gift"+n).style.display="block";
+ opened[n]=true;
+ if(opened.every(Boolean)){
+  document.getElementById("giftHint").textContent=
+  "All your gifts have been opened! You can continue. ♡";
+ }
+}
+
+update();
+</script>
+</body>
+</html>
