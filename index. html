@@ -1,302 +1,219 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ella's Little World ♡</title>
-
+<title>Ella's Little World 🎀</title>
 <style>
 *{box-sizing:border-box}
 body{
- margin:0;
+ margin:0;min-height:100vh;
  font-family:Georgia,serif;
- background:linear-gradient(135deg,#fff0f5,#fbd3e2,#fff8fb);
- color:#813d5b;
- text-align:center;
- min-height:100vh;
+ background:linear-gradient(145deg,#fff0f5,#f9dce8,#fff8fb);
+ color:#704253;text-align:center;
+ padding:20px 14px;
 }
-#app{max-width:650px;margin:auto;padding:22px 18px 45px}
-header{margin:10px auto 25px}
-.brand{font-size:13px;letter-spacing:4px;color:#b66b89}
-.progress{
- height:7px;background:#f4c4d7;border-radius:20px;
- overflow:hidden;margin:18px 0 30px;
+header{font-size:14px;letter-spacing:3px;color:#b45e82;margin:10px}
+h1{font-size:32px;color:#bd6488}
+h2{color:#bd6488}
+main{
+ max-width:520px;margin:25px auto;
+ background:#ffffffd9;padding:28px 20px;
+ border-radius:25px;
+ box-shadow:0 8px 30px #d99ab333;
+ min-height:390px;
 }
-#bar{height:100%;width:12.5%;background:#c65d88;transition:.4s}
-.page{display:none;animation:appear .5s ease}
+.page{display:none;animation:fade .4s}
 .page.active{display:block}
-@keyframes appear{
- from{opacity:0;transform:translateY(12px)}
- to{opacity:1;transform:translateY(0)}
-}
-h1{font-size:clamp(30px,8vw,45px);color:#b94e7b}
-h2{color:#b94e7b;font-size:27px}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 p{font-size:17px;line-height:1.8}
-.small{font-size:14px;color:#a66a83}
-.card{
- background:#fffafd;border:1px solid #f5c9da;
- border-radius:25px;padding:28px 22px;
- box-shadow:0 8px 25px #b45a7820;margin:18px 0;
-}
+.emoji{font-size:48px;margin:15px}
 button{
- border:0;border-radius:30px;padding:13px 25px;
- background:#bd5b85;color:white;font-size:15px;
- cursor:pointer;margin:8px;font-family:inherit;
+ border:0;border-radius:25px;padding:13px 22px;
+ margin:8px;background:#d783a5;color:white;
+ font-size:15px;cursor:pointer;
 }
-button.secondary{background:#f4d2df;color:#8b4260}
-button:disabled{opacity:.4;cursor:not-allowed}
-.nav{display:flex;justify-content:space-between;gap:10px;margin-top:28px}
-.nav button{min-width:110px}
-.sparkle{font-size:28px;margin:12px}
-.gifts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+button:active{transform:scale(.97)}
+button.secondary{background:#f3d5e2;color:#80465e}
+.nav{display:flex;justify-content:space-between;margin-top:25px}
+.progress{height:7px;background:#f4dce6;border-radius:20px;margin:18px 0}
+#bar{height:7px;width:8.33%;background:#c96f95;border-radius:20px;transition:.3s}
 .gift{
- background:#fff0f6;border:1px solid #edb6cc;
- border-radius:20px;padding:20px 7px;cursor:pointer;
- min-height:125px;display:flex;flex-direction:column;
- justify-content:center;align-items:center;
+ display:inline-block;width:105px;margin:8px;
+ padding:15px 5px;background:#fff0f5;
+ border:1px solid #e9b5ca;border-radius:16px;
+ cursor:pointer;font-size:34px;
 }
-.gift span{font-size:38px}
-.gift strong{font-size:13px;margin-top:10px}
-.message{
- display:none;background:#fff0f6;border-radius:18px;
- padding:16px;margin-top:15px;line-height:1.7;
-}
-.letter{text-align:left;line-height:1.9}
-.letter p{font-size:17px}
-.envelope{font-size:75px}
-.footer{font-size:13px;color:#b16c89;margin-top:30px}
+.gift small{display:block;font-size:12px;margin-top:8px}
+.reveal{display:none;background:#fff2f7;padding:15px;border-radius:15px;margin:12px 0}
+.letter{background:#fff7fa;padding:18px;border-radius:15px;text-align:left}
+footer{font-size:13px;color:#b77b92;margin:20px}
 </style>
 </head>
-
 <body>
-<div id="app">
+<header>✧ ELLA'S SPECIAL DAY ✧</header>
+<main>
+<div class="progress"><div id="bar"></div></div>
+<div id="counter">Page 1 of 12</div>
 
-<header>
- <div class="brand">✧ ELLA'S LITTLE WORLD ✧</div>
- <div class="progress"><div id="bar"></div></div>
- <div class="small" id="counter">Page 1 of 12</div>
-</header>
-
-<!-- 1 WELCOME -->
 <section class="page active">
- <div class="sparkle">✧ ♡ ✧</div>
- <div class="card">
-  <p class="small">A little world made especially for you</p>
-  <h1>Someone special deserves a special day...</h1>
-  <p>And today, that someone is YOU, Ella! ♡</p>
-  <p>Welcome to your own little birthday world. I have something special waiting for you.</p>
-  <div class="sparkle">🎀 ✨ 🎂</div>
- </div>
+<div class="emoji">🎀</div>
+<h1>Someone special deserves a special day...</h1>
+<p>And today, that special person is YOU, Ella! 💗</p>
+<p>Welcome to your own little birthday world. A place filled with smiles, surprises and love.</p>
+<p>Are you ready?</p>
 </section>
 
-<!-- 2 RULES -->
 <section class="page">
- <div class="card">
-  <h1>Before We Begin...</h1>
-  <p>Welcome, Ella! Before entering your birthday world, there are just a few little rules.</p>
-  <p>♡ Enjoy every moment.</p>
-  <p>♡ Accept all the birthday love.</p>
-  <p>♡ Don't rush. There are surprises waiting.</p>
-  <p>♡ Remember that today is all about YOU!</p>
-  <div class="sparkle">🎀</div>
- </div>
+<div class="emoji">👑</div>
+<h1>Birthday Rules</h1>
+<p>Welcome, Princess Ella!</p>
+<p>Today's rules are simple:</p>
+<p>🎀 Smile as much as possible.<br>
+💗 Enjoy every little surprise.<br>
+✨ Remember how special you are.<br>
+🥳 Have the happiest birthday!</p>
+<p>Most importantly, enjoy your day!</p>
 </section>
 
-<!-- 3 WHY ELLA IS SPECIAL -->
 <section class="page">
- <div class="card">
-  <h1>What Makes You Special?</h1>
-  <p>Ella, you are funny, sweet and caring.</p>
-  <p>You have a way of making moments brighter, bringing laughter and showing kindness in your own little ways.</p>
-  <p>This little website is a reminder that you are appreciated and deserve to be celebrated.</p>
-  <div class="sparkle">♡ 🌷 ♡</div>
- </div>
+<div class="emoji">🌷</div>
+<h1>Why Ella Is Special</h1>
+<p>Ella, you have a beautiful way of making people smile.</p>
+<p>Your funny side brings laughter, your sweetness makes moments brighter, and your caring heart makes you someone worth appreciating.</p>
+<p>Never stop being the wonderful person you are. 💕</p>
 </section>
 
-<!-- 4 MYSTERY GIFTS -->
 <section class="page">
- <div class="card">
-  <h1>The Mystery Gift Room</h1>
-  <p>Three little gifts are waiting for you. Tap each box to discover what's inside!</p>
-
-  <div class="gifts">
-   <div class="gift" onclick="openGift(0)">
-    <span>🎁</span><strong>Sweet Wishes</strong>
-   </div>
-   <div class="gift" onclick="openGift(1)">
-    <span>🎀</span><strong>Funny Wishes</strong>
-   </div>
-   <div class="gift" onclick="openGift(2)">
-    <span>💝</span><strong>Family Love</strong>
-   </div>
-  </div>
-
-  <div class="message" id="gift0">
-   May your days be filled with happiness, beautiful opportunities, laughter and lovely surprises. May this new year bring you wonderful things! ♡
-  </div>
-  <div class="message" id="gift1">
-   Happy birthday, Ella! Today you are officially allowed to eat cake, receive gifts and behave like the main character. No complaints accepted! 😂🎂
-  </div>
-  <div class="message" id="gift2">
-   May you always feel surrounded by love, support and people who genuinely care about you. Your family is wishing you a beautiful birthday and a wonderful year ahead. ♡
-  </div>
-
-  <p class="small" id="giftHint">Open all three gifts to continue.</p>
- </div>
+<div class="emoji">🎁</div>
+<h1>The Mystery Gift Room</h1>
+<p>Three little gifts are waiting for you. Tap each box to reveal its surprise!</p>
+<div class="gift" onclick="openGift(0)">🎁<small>Gift One</small></div>
+<div class="gift" onclick="openGift(1)">🎀<small>Gift Two</small></div>
+<div class="gift" onclick="openGift(2)">💝<small>Gift Three</small></div>
+<div id="gift0" class="reveal">💗 May your days be filled with laughter, beautiful memories and countless reasons to smile. Happy birthday, Ella!</div>
+<div id="gift1" class="reveal">😂 May your new age bring more funny moments, exciting adventures and happiness that never runs out!</div>
+<div id="gift2" class="reveal">🌷 Your family wishes you love, good health, peace, success and many wonderful years ahead. You are deeply appreciated!</div>
+<p id="giftHint">Open all three gifts to continue.</p>
 </section>
 
-<!-- 5 LETTER INTRO -->
 <section class="page">
- <div class="card">
-  <div class="envelope">💌</div>
-  <h1>A Little Letter For You</h1>
-  <p>There are some things that deserve more than a simple birthday message.</p>
-  <p>So, Ella, I put together a little letter just for you. Take your time and enjoy every chapter.</p>
-  <p class="small">Your special letter is waiting...</p>
- </div>
+<div class="emoji">💌</div>
+<h1>A Letter For Ella</h1>
+<p>Some words deserve more than a quick birthday message.</p>
+<p>So, Ella, here's a little letter made especially for you.</p>
+<p>Take your time and enjoy every page. 💗</p>
 </section>
 
-<!-- 6 LETTER CHAPTER 1 -->
 <section class="page">
- <div class="card letter">
-  <p class="small">CHAPTER ONE</p>
-  <h2>Dear Ella ♡</h2>
-  <p>Happy birthday, Ella!</p>
-  <p>Today is all about celebrating you, and I hope you know how special this day is. Another year, another reason to smile, and another opportunity to make beautiful memories.</p>
-  <p>I wanted to create something a little different for your birthday, something you could open and enjoy, instead of just sending an ordinary message.</p>
-  <p>And here we are! ♡</p>
- </div>
+<h1>Chapter One</h1>
+<div class="emoji">🌸</div>
+<div class="letter">
+<h2>Dear Ella,</h2>
+<p>Happy birthday! Today is all about celebrating you and the wonderful person you are.</p>
+<p>I hope this new chapter of your life brings you beautiful opportunities, exciting experiences and plenty of reasons to be happy.</p>
+</div>
 </section>
 
-<!-- 7 LETTER CHAPTER 2 -->
 <section class="page">
- <div class="card letter">
-  <p class="small">CHAPTER TWO</p>
-  <h2>Your Little Personality</h2>
-  <p>One thing about you, Ella, is that you are funny, sweet and caring.</p>
-  <p>You bring your own kind of energy, and that is something worth appreciating.</p>
-  <p>Never lose the lovely parts of yourself. Keep laughing, keep being kind and keep being wonderfully YOU.</p>
- </div>
+<h1>Chapter Two</h1>
+<div class="emoji">😂</div>
+<div class="letter">
+<h2>Your Little Personality</h2>
+<p>One thing about you, Ella, is that you know how to bring laughter into a moment!</p>
+<p>Your funny, sweet and caring nature makes you special. Keep that lovely personality and never lose the little things that make you YOU.</p>
+</div>
 </section>
 
-<!-- 8 LETTER CHAPTER 3 -->
 <section class="page">
- <div class="card letter">
-  <p class="small">CHAPTER THREE</p>
-  <h2>If I Could Give You Anything...</h2>
-  <p>I would wish you happiness that lasts, friendships that are genuine and opportunities that take you closer to your dreams.</p>
-  <p>I wish you beautiful experiences, countless reasons to smile and the courage to go after everything good that life has waiting for you.</p>
-  <p>May this new chapter be kinder, brighter and full of blessings.</p>
- </div>
+<h1>Chapter Three</h1>
+<div class="emoji">✨</div>
+<div class="letter">
+<h2>If I Could Give You Anything</h2>
+<p>I would wish you happiness that stays, friendships that are genuine, opportunities that open beautiful doors and success in everything you work towards.</p>
+<p>May life give you many reasons to feel proud of yourself.</p>
+</div>
 </section>
 
-<!-- 9 LETTER CHAPTER 4 -->
 <section class="page">
- <div class="card letter">
-  <p class="small">CHAPTER FOUR</p>
-  <h2>A Little Reminder</h2>
-  <p>Always remember that you deserve kindness, appreciation and genuine love.</p>
-  <p>Never feel that you have to be perfect to be celebrated. You are allowed to grow, learn, make mistakes and discover new things about yourself.</p>
-  <p>Keep shining in your own way, Ella. ♡</p>
- </div>
+<h1>Chapter Four</h1>
+<div class="emoji">💗</div>
+<div class="letter">
+<h2>A Little Reminder</h2>
+<p>Always remember that you are appreciated and loved.</p>
+<p>You don't have to be perfect to be special. Keep growing, keep learning, keep laughing and keep being the caring person you are.</p>
+</div>
 </section>
 
-<!-- 10 LETTER CHAPTER 5 -->
 <section class="page">
- <div class="card letter">
-  <p class="small">CHAPTER FIVE</p>
-  <h2>One Last Thing...</h2>
-  <p>I hope you look back on today and remember how loved and celebrated you are.</p>
-  <p>Thank you for being the funny, sweet and caring Ella that we know.</p>
-  <p>Happy birthday once again! May your next chapter be filled with beautiful surprises.</p>
-  <p style="text-align:right">With love,<br><strong>Comfort ♡</strong></p>
- </div>
+<h1>Chapter Five</h1>
+<div class="emoji">💌</div>
+<div class="letter">
+<h2>One Last Thing</h2>
+<p>Ella, I hope you look back on this birthday with a smile.</p>
+<p>May the year ahead be kinder, brighter and filled with moments you will treasure.</p>
+<p>Happy birthday once again!</p>
+<p>With love,<br><b>Comfort 💗</b></p>
+</div>
 </section>
 
-<!-- 11 GRAND FINALE -->
 <section class="page">
- <div class="card">
-  <div class="sparkle">🎂 ✨ 🎀</div>
-  <h1>Happy Birthday, Ella!</h1>
-  <p>May your smile never fade, your heart remain happy and your days be filled with beautiful moments.</p>
-  <h2>Today is YOUR day! ♡</h2>
-  <p>Enjoy every second of it.</p>
-  <div class="sparkle">🌷 💗 🌷</div>
-  <p class="small">A little birthday world, made with love.</p>
-  <button onclick="nextPage()">Leave Website ♡</button>
- </div>
+<div class="emoji">🎂</div>
+<h1>The Grand Finale!</h1>
+<p>And now, the final birthday wish...</p>
+<p>May your new age be filled with laughter, love, peace, good health and beautiful surprises.</p>
+<h2>HAPPY BIRTHDAY, ELLA! 🎉</h2>
+<button onclick="go(11)">Leave Website 💗</button>
 </section>
 
-<!-- 12 GOODBYE -->
 <section class="page">
- <div class="card">
-  <div class="sparkle">🌙 ✨</div>
-  <h1>Until Next Time, Ella...</h1>
-  <p>Thank you for visiting your little birthday world.</p>
-  <p>May the happiness you felt here follow you into every new day.</p>
-  <h2>Stay lovely. Stay happy. ♡</h2>
-  <p>Made especially for you,</p>
-  <h2>Comfort</h2>
-  <div class="sparkle">🎀 ♡ 🎀</div>
- </div>
+<div class="emoji">🌙</div>
+<h1>Until Next Time, Ella</h1>
+<p>Thank you for visiting your little birthday world.</p>
+<p>May your birthday be as lovely and special as you are.</p>
+<p>Keep smiling, Princess. 🎀</p>
+<h2>With love,</h2>
+<h1>Comfort 💗</h1>
+<p>Happy Birthday!</p>
 </section>
 
 <div class="nav">
- <button class="secondary" id="back" onclick="prevPage()">← Back</button>
- <button id="next" onclick="nextPage()">Next →</button>
+<button class="secondary" id="back" onclick="go(current-1)">← Back</button>
+<button id="next" onclick="go(current+1)">Next →</button>
 </div>
-
-<div class="footer">Made with love ♡ Comfort</div>
-</div>
+</main>
+<footer>Made with love by Comfort ✧</footer>
 
 <script>
-const pages=document.querySelectorAll(".page");
 let current=0;
+const pages=document.querySelectorAll(".page");
 let opened=[false,false,false];
 
-function update(){
- pages.forEach((p,i)=>p.classList.toggle("active",i===current));
- document.getElementById("counter").textContent=
- "Page "+(current+1)+" of "+pages.length;
- document.getElementById("bar").style.width=
- ((current+1)/pages.length*100)+"%";
- document.getElementById("back").style.visibility=
- current===0?"hidden":"visible";
- document.getElementById("next").style.display=
- current===pages.length-1||current===10?"none":"inline-block";
- window.scrollTo({top:0,behavior:"smooth"});
+function openGift(n){
+ opened[n]=true;
+ document.getElementById("gift"+n).style.display="block";
+ if(opened.every(Boolean)){
+  document.getElementById("giftHint").textContent="All your gifts are open! You can continue. 💗";
+ }
 }
-
-function nextPage(){
+function go(n){
+ if(n<0||n>=pages.length)return;
  if(current===3&&!opened.every(Boolean)){
-  document.getElementById("giftHint").textContent=
-  "Open all three gifts first, Ella! ♡";
+  document.getElementById("giftHint").textContent="Open all three gifts first, Ella! 🎁";
   return;
  }
- if(current<pages.length-1){
-  current++;
-  update();
- }
+ pages[current].classList.remove("active");
+ current=n;
+ pages[current].classList.add("active");
+ document.getElementById("counter").textContent="Page "+(current+1)+" of "+pages.length;
+ document.getElementById("bar").style.width=((current+1)/pages.length*100)+"%";
+ document.getElementById("back").style.visibility=current===0?"hidden":"visible";
+ document.getElementById("next").style.display=(current===10||current===11)?"none":"inline-block";
+ window.scrollTo(0,0);
 }
-
-function prevPage(){
- if(current>0){
-  current--;
-  update();
- }
-}
-
-function openGift(n){
- document.getElementById("gift"+n).style.display="block";
- opened[n]=true;
- if(opened.every(Boolean)){
-  document.getElementById("giftHint").textContent=
-  "All your gifts have been opened! You can continue. ♡";
- }
-}
-
-update();
+go(0);
 </script>
 </body>
 </html>
